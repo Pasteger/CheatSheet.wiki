@@ -1,1 +1,0 @@
-![Главное окно приложения](https://trello.com/1/cards/61643be378ee516658d4c645/attachments/6170293f1d80ed451b197d96/previews/617029401d80ed451b197dbe/download/Screenshot_2021-10-20-17-34-20-030_com.example.cheatsheet.jpg)
